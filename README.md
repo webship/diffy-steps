@@ -354,6 +354,10 @@ Issues and pull requests are tracked on GitHub. `2.0.x` is the single active bra
 
 Extracted from [webship-js](https://github.com/webship/webship-js), where these steps first shipped as an optional layer. The Diffy contract is taken from [Diffy's Swagger](https://app.diffy.website/rest) and its open-source [PHP client](https://github.com/DiffyWebsite/diffy-php) and [CLI](https://github.com/DiffyWebsite/diffy-cli).
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT © Webship.co — see [LICENSE](LICENSE).

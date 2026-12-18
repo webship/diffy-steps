@@ -4,6 +4,10 @@
 
 [![Test](https://github.com/webship/diffy-steps/actions/workflows/test.yml/badge.svg)](https://github.com/webship/diffy-steps/actions/workflows/test.yml)
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/diffy-steps) · [GitHub](https://github.com/webship/diffy-steps) · [Issues](https://github.com/webship/diffy-steps/issues) · [Releases](https://github.com/webship/diffy-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/diffy-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Step definitions for visual-regression testing with [Diffy](https://diffy.website), for [webship-js](https://www.npmjs.com/package/webship-js), the Playwright and Cucumber BDD framework. A scenario captures full-page screenshots of your site at several breakpoints, sends them to Diffy, compares two sets and states what it expects from the result:
 
 ```gherkin
@@ -222,6 +226,10 @@ Settings resolve in this order: `DIFFY_*` environment variables, then `worldPara
 | `DIFFY_COMMIT_SHA` | Commit SHA sent with an environment comparison (GitHub check) | *unset* |
 | `DIFFY_ENV1_URL`, `DIFFY_ENV2_URL` | Address of a `custom` environment; `DIFFY_ENV1_URL` is also the address for `create a visual screenshot from the "custom" environment` | *unset* |
 | `DIFFY_ENV1_USER`, `DIFFY_ENV1_PASS`, `DIFFY_ENV2_USER`, `DIFFY_ENV2_PASS` | Basic-authentication login of a `custom` environment | *unset* |
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 
